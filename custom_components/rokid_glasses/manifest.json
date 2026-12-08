@@ -1,0 +1,12 @@
+{
+  "domain": "rokid_glasses",
+  "name": "乐奇眼镜",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["http"],
+  "documentation": "https://open.rokid.com/aiui",
+  "iot_class": "local_push",
+  "issue_tracker": "https://open.rokid.com/aiui",
+  "requirements": [],
+  "version": "0.1.0"
+}

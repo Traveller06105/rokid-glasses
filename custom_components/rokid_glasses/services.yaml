@@ -1,0 +1,10 @@
+generate_pairing_code:
+  name: 生成配对码
+  description: 生成一个新的 6 位配对码，并在通知中心显示，供眼镜端输入。
+  fields:
+    agent:
+      name: 智能体名称
+      description: 眼镜上智能体的显示名，仅用于提示文案。
+      example: 家里
+      selector:
+        text:

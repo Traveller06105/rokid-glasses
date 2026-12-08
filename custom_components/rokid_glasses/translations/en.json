@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Rokid Glasses",
+        "description": "Pick the entities the glasses may see and control. Defaults to the entities already exposed to Assist; you can change this later in Configure.",
+        "data": {
+          "entities": "Entities available on the glasses",
+          "title": "Title shown on the glasses",
+          "style": "Panel style"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured. Use Configure to change it."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Rokid Glasses settings",
+        "description": "Saved changes reach the glasses on the next refresh. No re-pairing needed.",
+        "data": {
+          "entities": "Entities available on the glasses",
+          "title": "Title shown on the glasses",
+          "style": "Panel style"
+        }
+      }
+    }
+  },
+  "services": {
+    "generate_pairing_code": {
+      "name": "Generate pairing code",
+      "description": "Create a new 6-digit pairing code and show it as a notification.",
+      "fields": {
+        "agent": {
+          "name": "Agent name",
+          "description": "Display name of the agent on the glasses, used for the prompt only."
+        }
+      }
+    }
+  }
+}

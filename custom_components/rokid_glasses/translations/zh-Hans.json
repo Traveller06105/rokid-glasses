@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "乐奇眼镜",
+        "description": "选择允许眼镜看到和控制的实体。默认取「暴露给语音助手」的名单，之后随时可以在「配置」里改。",
+        "data": {
+          "entities": "允许眼镜访问的实体",
+          "title": "眼镜上显示的标题",
+          "style": "面板样式"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "已经配置过了，请到集成卡片的「配置」里修改。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "乐奇眼镜设置",
+        "description": "改完保存即可，眼镜下次刷新就生效，不需要重新配对或重装。",
+        "data": {
+          "entities": "允许眼镜访问的实体",
+          "title": "眼镜上显示的标题",
+          "style": "面板样式"
+        }
+      }
+    }
+  },
+  "services": {
+    "generate_pairing_code": {
+      "name": "生成配对码",
+      "description": "生成一个新的 6 位配对码，并在通知中心显示，供眼镜端输入。",
+      "fields": {
+        "agent": {
+          "name": "智能体名称",
+          "description": "眼镜上智能体的显示名，仅用于提示文案。"
+        }
+      }
+    }
+  }
+}
